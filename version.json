@@ -1,5 +1,5 @@
 {
-  "version": "2.20.0",
-  "apkUrl": "https://github.com/userpick05/mavin-ops-releases/releases/download/v2.20.0/mavin-ops-2.20.0.apk",
-  "notes": "STAR CITIZEN 5.0. Mavin is up to date for 5.0: minerals, mining gear, blueprints, missions, hauling routes, box weights, cargo holds and trade items.\n\nNYX I MINING. 19 ores on Nyx I's surface, grouped by ship, ROC and hand. The six that turn up on loose rock, grass or stagnant water are marked untested until someone finds one in game. Rock Break has a Nyx I surface option, also untested.\n\nSHIPS. The Anvil HM6 Auxilia, the Greycat MFC and six new Wikelo editions get their holds. The MPUV Tractor is now the Argo MPUV, as in the game; your saved ships keep working.\n\nSEARCH TAKES YOU THERE. Pick a search result and Mavin opens it: a mineral, a place, a ship's hold, a refinery order.\n\nMAPS ARE ON THE WEBSITE. The Star map and the Nyx I map are at mavin-ops.web.app.\n\nFan-made, not affiliated with Cloud Imperium Games."
+  "version": "2.20.1",
+  "apkUrl": "https://github.com/userpick05/mavin-ops-releases/releases/download/v2.20.1/mavin-ops-2.20.1.apk",
+  "notes": "BERYL QUALITY FIX. Beryl's quality choices now match the game: 287, 575, 602, 741, 854, 927, 963 and 1000. A Beryl lot refined at 741 can be recorded. Beryl lots you saved before keep their number; one saved at 717 now shows \"plays as 741\", so edit it if you only picked the nearest choice.\n\nEvery other ore's quality choices, and all other data, are unchanged.\n\nFan-made, not affiliated with Cloud Imperium Games."
 }
