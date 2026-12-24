@@ -1,5 +1,5 @@
 {
-  "version": "2.20.1",
-  "apkUrl": "https://github.com/userpick05/mavin-ops-releases/releases/download/v2.20.1/mavin-ops-2.20.1.apk",
-  "notes": "BERYL QUALITY FIX. Beryl's quality choices now match the game: 287, 575, 602, 741, 854, 927, 963 and 1000. A Beryl lot refined at 741 can be recorded. Beryl lots you saved before keep their number; one saved at 717 now shows \"plays as 741\", so edit it if you only picked the nearest choice.\n\nEvery other ore's quality choices, and all other data, are unchanged.\n\nFan-made, not affiliated with Cloud Imperium Games."
+  "version": "2.20.2",
+  "apkUrl": "https://github.com/userpick05/mavin-ops-releases/releases/download/v2.20.2/mavin-ops-2.20.2.apk",
+  "notes": "ROCK SCAN PHOTOS READ THE 5.0 HUD. When the scan shows your gear's cut beside resistance (\"-30%  5%\"), Mavin sets the rock's own resistance for you; Laser on puts the shown value back.\n\nIt reads the mining laser panel too: your laser and each module. Fit them to your loadout or save them as a new one (with Undo). A FLTR module, which the panel can't show, is named for you to set, never guessed.\n\nIt reads how far away the rock is and says how much of your laser's power reaches it. The ore list the 5.0 HUD draws twice is counted once.\n\nFan-made, not affiliated with Cloud Imperium Games."
 }
