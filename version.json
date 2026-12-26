@@ -1,5 +1,5 @@
 {
-  "version": "2.20.2",
-  "apkUrl": "https://github.com/userpick05/mavin-ops-releases/releases/download/v2.20.2/mavin-ops-2.20.2.apk",
-  "notes": "ROCK SCAN PHOTOS READ THE 5.0 HUD. When the scan shows your gear's cut beside resistance (\"-30%  5%\"), Mavin sets the rock's own resistance for you; Laser on puts the shown value back.\n\nIt reads the mining laser panel too: your laser and each module. Fit them to your loadout or save them as a new one (with Undo). A FLTR module, which the panel can't show, is named for you to set, never guessed.\n\nIt reads how far away the rock is and says how much of your laser's power reaches it. The ore list the 5.0 HUD draws twice is counted once.\n\nFan-made, not affiliated with Cloud Imperium Games."
+  "version": "2.20.4",
+  "apkUrl": "https://github.com/userpick05/mavin-ops-releases/releases/download/v2.20.4/mavin-ops-2.20.4.apk",
+  "notes": "ROCK BREAK CHECKS GEM ROCKS. Scan one (Feynmaline, Glacosite, Beradom, hand gems) or tap Gem rock, and it checks the four ROC lasers instead of your ship.\n\nIt shows the heaviest rock each laser can hold. Over that, break it with a ship first, then mine the pieces. Gem rocks on Nyx I no longer get ship-rock numbers.\n\nThe photo reader reads small totals like \"499.84m SCU\" correctly. Best estimate: checked on one gem rock so far, so more scans help.\n\nFan-made, not affiliated with Cloud Imperium Games."
 }
